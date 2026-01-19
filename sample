@@ -1,1 +1,11 @@
-hello world
+Workflow: Playbook Configuration
+=================================
+
+State: Start
+  -> New State 2
+
+State: New State 2
+  Action: Send Approval mail
+
+State: End
+  <- New State 2
